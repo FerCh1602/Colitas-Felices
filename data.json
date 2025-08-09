@@ -1,0 +1,315 @@
+[
+
+  {
+
+    "id": "albergue-1",
+
+    "donationsURL": "https://www.paypal.com",
+
+    "nombre": "Esperanza Patitas Iqueñas",
+
+    "ubicacion": "Urb. San Isidro, Ica, Perú",
+
+    "contacto": {
+
+      "telefono": "+51 987 654 321",
+
+      "email": "contacto@esperanzapatitas.pe",
+
+      "redesSociales": [
+
+        "https://facebook.com/esperanzapatitasica",
+
+        "https://instagram.com/esperanzapatitas"
+
+      ]
+
+    },
+
+
+
+    "descripcion": "Un refugio dedicado al rescate y rehabilitación de perros y gatos abandonados en la región de Ica, buscando siempre su segundo hogar.",
+
+    "mision": "Nuestra misión es educar a la comunidad sobre la tenencia responsable de mascotas y erradicar el abandono animal en Ica.",
+
+    "verificado": true,
+
+    "necesidadesUrgentes": [
+
+      "100 kg de comida para perro (adulto)",
+
+      "50 kg de comida para gatitos",
+
+      "Antiparasitarios internos y externos",
+
+      "Periódicos y sábanas viejas para camas",
+
+      "Voluntarios para limpieza y alimentación (mañanas)",
+
+      "Donaciones para esterilizaciones y castraciones"
+
+    ],
+
+    "animalesParaAdopcion": [
+
+      {
+
+        "id": "animal-101",
+
+        "nombre": "Bobby",
+
+        "especie": "Perro",
+
+        "raza": "Mestizo",
+
+        "edad": "3 años",
+
+        "sexo": "Macho",
+
+        "tamano": "Mediano",
+
+        "color": "Marrón y blanco",
+
+        "microchip": "No",
+
+        "situacion": "En adopción",
+
+        "historia": "Rescatado cerca de la Plaza de Armas, Bobby es un perro mestizo muy juguetón y amigable. Adora los paseos y es ideal para familias activas.",
+
+        "estadoSalud": "Excelente, desparasitado y vacunado.",
+
+        "vacunasOperaciones": "Vacunas completas, castrado.",
+
+        "fotoURL": "assets/mascotas/perro1.webp"
+
+      },
+
+      {
+
+        "id": "animal-102",
+
+        "nombre": "Pelusa",
+
+        "especie": "Gato",
+
+        "raza": "Criollo",
+
+        "edad": "1 año",
+
+        "sexo": "Hembra",
+
+        "tamano": "Pequeño",
+
+        "color": "Gris y blanco",
+
+        "microchip": "No",
+
+        "situacion": "En adopción",
+
+        "historia": "Pelusa es una gata curiosa y exploradora. Encontrada cerca de la laguna de Huacachina, le encanta observar desde las alturas y recibir caricias.",
+
+        "estadoSalud": "Saludable, con chequeos al día.",
+
+        "vacunasOperaciones": "Vacunas completas, esterilizada.",
+
+        "fotoURL": "assets/mascotas/gato1.webp"
+
+      }
+
+    ]
+
+  },
+
+  {
+
+    "id": "albergue-2",
+
+    "donationsURL": "https://www.paypal.com",
+
+    "nombre": "Manos Solidarias por los Animales",
+
+    "ubicacion": "Distrito de Parcona, Ica, Perú",
+
+    "contacto": {
+
+      "telefono": "+51 999 888 777",
+
+      "email": "info@manossolidarias.org.pe",
+
+      "redesSociales": [
+
+        "https://facebook.com/manossolidariasica",
+
+        "https://twitter.com/manossolidarias"
+
+      ]
+
+    },
+
+    "descripcion": "Nos enfocamos en el rescate de animales en zonas rurales y de escasos recursos en la provincia de Ica.",
+
+    "mision": "Proporcionar atención veterinaria, nutrición y un refugio seguro a animales en condiciones vulnerables, promoviendo su recuperación y adopción responsable.",
+
+    "verificado": true,
+
+    "necesidadesUrgentes": [
+
+      "Jaulas de transporte de metal",
+
+      "Suplementos vitamínicos para cachorros y gatitos",
+
+      "Voluntarios para campañas de sensibilización (domingos)",
+
+      "Arroz y pollo para dieta blanda de animales enfermos"
+
+    ],
+
+    "animalesParaAdopcion": [
+
+      {
+
+        "id": "animal-201",
+
+        "nombre": "Chiky",
+
+        "especie": "Perro",
+
+        "raza": "Criollo",
+
+        "edad": "3 años",
+
+        "sexo": "Macho",
+
+        "tamano": "Pequeño",
+
+        "color": "Negro y blanco",
+
+        "microchip": "No",
+
+        "situacion": "En adopción",
+
+        "historia": "Chiky es un perro pequeño, muy cariñoso y alegre. Siempre con ganas de jugar.",
+
+        "estadoSalud": "Estable, con un poco de desnutrición inicial. Ya recuperado.",
+
+        "vacunasOperaciones": "Vacunas al día, esterilizado.",
+
+        "fotoURL": "assets/mascotas/perro2.webp"
+
+      }
+
+    ]
+
+  },
+
+  {
+
+    "id": "albergue-3",
+
+    "donationsURL": "https://www.paypal.com",
+
+    "nombre": "El Rincón del Gatuno Iqueño",
+
+    "ubicacion": "Centro de Ica, Perú",
+
+    "contacto": {
+
+      "telefono": "+51 977 666 555",
+
+      "email": "adopciones@rincongatuno.pe",
+
+      "redesSociales": [
+
+        "https://instagram.com/rincongatunoica"
+
+      ]
+
+    },
+
+    "descripcion": "Un hogar temporal y de tránsito exclusivo para gatos, con énfasis en la esterilización y el control de colonias felinas en la ciudad.",
+
+    "mision": "Mejorar la calidad de vida de los gatos callejeros y promover su adopción en hogares comprometidos de Ica.",
+
+    "verificado": false,
+
+    "necesidadesUrgentes": [
+
+      "Juguetes interactivos para gatos",
+
+      "Comida seca de alta calidad para gatos (todas las edades)",
+
+      "Voluntarios para socialización y juegos con gatos"
+
+    ],
+
+    "animalesParaAdopcion": [
+
+      {
+
+        "id": "animal-301",
+
+        "nombre": "Max",
+
+        "especie": "Gato",
+
+        "raza": "Mestizo",
+
+        "edad": "6 meses",
+
+        "sexo": "Macho",
+
+        "tamano": "Pequeño",
+
+        "color": "Negro",
+
+        "microchip": "No",
+
+        "situacion": "En adopción",
+
+        "historia": "Max es un gatito joven y muy curioso, con ojos azules penetrantes. Le encanta explorar y es muy juguetón, ideal para una casa con espacio.",
+
+        "estadoSalud": "Saludable, en pleno crecimiento.",
+
+        "vacunasOperaciones": "Desparasitado, primera vacuna felina.",
+
+        "fotoURL": "assets/mascotas/gato2.webp"
+
+      },
+
+      {
+
+        "id": "animal-302",
+
+        "nombre": "Felix",
+
+        "especie": "Gato",
+
+        "raza": "Mestizo",
+
+        "edad": "4 años",
+
+        "sexo": "Macho",
+
+        "tamano": "Mediano",
+
+        "color": "Atigrado",
+
+        "microchip": "No",
+
+        "situacion": "En adopción, difusión urgente",
+
+        "historia": "Felix es un gato muy travieso y jugueton, ademas de ser muy alegre y dinámico",
+
+        "estadoSalud": "Recuperado de una operación de esterilización, necesita un ambiente tranquilo.",
+
+        "vacunasOperaciones": "Vacunas al día, esterilizado.",
+
+        "fotoURL": "assets/mascotas/gato3.webp"
+
+      }
+
+    ]
+
+  }
+
+]
